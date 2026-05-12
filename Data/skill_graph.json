@@ -1,682 +1,4838 @@
-{
-  "nodes": [
-    {
-      "id": "0",
-      "name": "cv",
-      "level": 0,
-      "score": null
-    },
-    {
-      "id": "1",
-      "name": "軟體工程基礎",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "1.1",
-      "name": "程式語言基礎",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "1.2",
-      "name": "系統設計與架構",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "1.3",
-      "name": "演算法與資料結構",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "1.4",
-      "name": "軟體測試與品質",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "1.5",
-      "name": "版本控制與協作",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "2",
-      "name": "後端開發",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "2.1",
-      "name": "API 設計與實作",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "2.2",
-      "name": "後端框架與服務",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "2.3",
-      "name": "網路與通訊",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "2.4",
-      "name": "資料庫設計與管理",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "2.5",
-      "name": "身份驗證與授權",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "3",
-      "name": "前端開發",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "3.1",
-      "name": "Web 前端",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "3.2",
-      "name": "行動前端",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "4",
-      "name": "資料工程",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "4.1",
-      "name": "批次資料處理",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "4.2",
-      "name": "串流資料處理",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "4.3",
-      "name": "ETL 與資料管道",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "4.4",
-      "name": "資料儲存與檢索",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "5",
-      "name": "人工智慧與機器學習",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "5.1",
-      "name": "機器學習演算法",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "5.2",
-      "name": "深度學習模型",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "5.3",
-      "name": "NLP 與語音處理",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "5.4",
-      "name": "電腦視覺",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "6",
-      "name": "DevOps 與雲端",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "6.1",
-      "name": "持續整合與部署",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "6.2",
-      "name": "雲端平台",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "6.3",
-      "name": "容器與虛擬化",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "6.4",
-      "name": "基礎設施即程式碼",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "7",
-      "name": "資安與隱私",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "7.1",
-      "name": "應用程式安全",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "7.2",
-      "name": "網路安全",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "7.3",
-      "name": "資料隱私與合規",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "8",
-      "name": "產品與專案管理",
-      "level": 1,
-      "score": null
-    },
-    {
-      "id": "8.1",
-      "name": "敏捷與Scrum",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "8.2",
-      "name": "需求分析",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "8.3",
-      "name": "專案規劃與追蹤",
-      "level": 2,
-      "score": null
-    },
-    {
-      "id": "1.1.1",
-      "name": "Python",
-      "level": 3,
-      "score": 5
-    },
-    {
-      "id": "1.1.2",
-      "name": "C/C++",
-      "level": 3,
-      "score": 3.5
-    },
-    {
-      "id": "1.1.3",
-      "name": "Java",
-      "level": 3,
-      "score": 3
-    },
-    {
-      "id": "1.1.4",
-      "name": "Kotlin",
-      "level": 3,
-      "score": 2.5
-    },
-    {
-      "id": "1.1.5",
-      "name": "SQL",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "1.1.6",
-      "name": "JavaScript",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "3.1.1",
-      "name": "JavaScript",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "5.2.1",
-      "name": "PyTorch",
-      "level": 3,
-      "score": 5
-    },
-    {
-      "id": "3.1.2",
-      "name": "Streamlit",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "2.1.1",
-      "name": "FastAPI",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "2.2.1",
-      "name": "FastAPI",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "2.1.2",
-      "name": "Flask",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "2.2.2",
-      "name": "Flask",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "2.2.3",
-      "name": "Spring Boot",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "3.2.1",
-      "name": "Flutter",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "1.5.1",
-      "name": "Git",
-      "level": 3,
-      "score": 5
-    },
-    {
-      "id": "6.1.1",
-      "name": "CI/CD",
-      "level": 3,
-      "score": 5
-    },
-    {
-      "id": "5.3.1",
-      "name": "Hugging Face",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "6.2.1",
-      "name": "Google Cloud Platform",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "2.4.1",
-      "name": "MongoDB",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "2.4.2",
-      "name": "MySQL",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "1.2.1",
-      "name": "Linux",
-      "level": 3,
-      "score": 3.5
-    },
-    {
-      "id": "6.3.1",
-      "name": "Docker",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "6.3.2",
-      "name": "Kubernetes",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "5.3.2",
-      "name": "BERT",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "5.2.2",
-      "name": "GCN",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "5.4.1",
-      "name": "YOLOv8",
-      "level": 3,
-      "score": 4.5
-    },
-    {
-      "id": "5.4.2",
-      "name": "MediaPipe",
-      "level": 3,
-      "score": 4
-    },
-    {
-      "id": "5.4.3",
-      "name": "Pix2Pix",
-      "level": 3,
-      "score": 4
-    }
-  ],
-  "links": [
-    {
-"source": "0",
-      "target": "1"
-    },
-    {
-"source": "0",
-      "target": "2"
-    },
-    {
-"source": "0",
-      "target": "3"
-    },
-    {
-"source": "0",
-      "target": "4"
-    },
-    {
-"source": "0",
-      "target": "5"
-    },
-    {
-"source": "0",
-      "target": "6"
-    },
-    {
-"source": "0",
-      "target": "7"
-    },
-    {
-"source": "0",
-      "target": "8"
-    },
-    {
-      "source": "1.1",
-      "target": "1.1.1"
-    },
-    {
-      "source": "1.1",
-      "target": "1.1.2"
-    },
-    {
-      "source": "1.1",
-      "target": "1.1.3"
-    },
-    {
-      "source": "1.1",
-      "target": "1.1.4"
-    },
-    {
-      "source": "1.1",
-      "target": "1.1.5"
-    },
-    {
-      "source": "1.1",
-      "target": "1.1.6"
-    },
-    {
-      "source": "3.1",
-      "target": "3.1.1"
-    },
-    {
-      "source": "5.2",
-      "target": "5.2.1"
-    },
-    {
-      "source": "3.1",
-      "target": "3.1.2"
-    },
-    {
-      "source": "2.1",
-      "target": "2.1.1"
-    },
-    {
-      "source": "2.2",
-      "target": "2.2.1"
-    },
-    {
-      "source": "2.1",
-      "target": "2.1.2"
-    },
-    {
-      "source": "2.2",
-      "target": "2.2.2"
-    },
-    {
-      "source": "2.2",
-      "target": "2.2.3"
-    },
-    {
-      "source": "3.2",
-      "target": "3.2.1"
-    },
-    {
-      "source": "1.5",
-      "target": "1.5.1"
-    },
-    {
-      "source": "6.1",
-      "target": "6.1.1"
-    },
-    {
-      "source": "5.3",
-      "target": "5.3.1"
-    },
-    {
-      "source": "6.2",
-      "target": "6.2.1"
-    },
-    {
-      "source": "2.4",
-      "target": "2.4.1"
-    },
-    {
-      "source": "2.4",
-      "target": "2.4.2"
-    },
-    {
-      "source": "1.2",
-      "target": "1.2.1"
-    },
-    {
-      "source": "6.3",
-      "target": "6.3.1"
-    },
-    {
-      "source": "6.3",
-      "target": "6.3.2"
-    },
-    {
-      "source": "5.3",
-      "target": "5.3.2"
-    },
-    {
-      "source": "5.2",
-      "target": "5.2.2"
-    },
-    {
-      "source": "5.4",
-      "target": "5.4.1"
-    },
-    {
-      "source": "5.4",
-      "target": "5.4.2"
-    },
-    {
-      "source": "5.4",
-      "target": "5.4.3"
-    },
-    {
-      "source": "1",
-      "target": "1.1"
-    },
-    {
-      "source": "1",
-      "target": "1.2"
-    },
-    {
-      "source": "1",
-      "target": "1.3"
-    },
-    {
-      "source": "1",
-      "target": "1.4"
-    },
-    {
-      "source": "1",
-      "target": "1.5"
-    },
-    {
-      "source": "2",
-      "target": "2.1"
-    },
-    {
-      "source": "2",
-      "target": "2.2"
-    },
-    {
-      "source": "2",
-      "target": "2.3"
-    },
-    {
-      "source": "2",
-      "target": "2.4"
-    },
-    {
-      "source": "2",
-      "target": "2.5"
-    },
-    {
-      "source": "3",
-      "target": "3.1"
-    },
-    {
-      "source": "3",
-      "target": "3.2"
-    },
-    {
-      "source": "4",
-      "target": "4.1"
-    },
-    {
-      "source": "4",
-      "target": "4.2"
-    },
-    {
-      "source": "4",
-      "target": "4.3"
-    },
-    {
-      "source": "4",
-      "target": "4.4"
-    },
-    {
-      "source": "5",
-      "target": "5.1"
-    },
-    {
-      "source": "5",
-      "target": "5.2"
-    },
-    {
-      "source": "5",
-      "target": "5.3"
-    },
-    {
-      "source": "5",
-      "target": "5.4"
-    },
-    {
-      "source": "6",
-      "target": "6.1"
-    },
-    {
-      "source": "6",
-      "target": "6.2"
-    },
-    {
-      "source": "6",
-      "target": "6.3"
-    },
-    {
-      "source": "6",
-      "target": "6.4"
-    },
-    {
-      "source": "7",
-      "target": "7.1"
-    },
-    {
-      "source": "7",
-      "target": "7.2"
-    },
-    {
-      "source": "7",
-      "target": "7.3"
-    },
-    {
-      "source": "8",
-      "target": "8.1"
-    },
-    {
-      "source": "8",
-      "target": "8.2"
-    },
-    {
-      "source": "8",
-      "target": "8.3"
-    }
-  ]
-}
+[
+  {
+    "personId": 1,
+    "nodes": [
+      {
+        "id": "p1",
+        "name": "第1位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p1.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p1.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p1.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p1.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p1.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p1.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p1.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p1.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p1.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p1.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p1.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p1.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p1.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 5.9
+      },
+      {
+        "id": "p1.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6
+      },
+      {
+        "id": "p1.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 4.8
+      },
+      {
+        "id": "p1.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 6.6
+      },
+      {
+        "id": "p1.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 8.4
+      },
+      {
+        "id": "p1.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 6.3
+      },
+      {
+        "id": "p1.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 7.1
+      },
+      {
+        "id": "p1.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p1.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 5.5
+      },
+      {
+        "id": "p1.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 4.6
+      },
+      {
+        "id": "p1.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p1.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p1.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p1.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 3.8
+      },
+      {
+        "id": "p1.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p1.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p1.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p1.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p1.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 2.8
+      },
+      {
+        "id": "p1.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.9
+      }
+    ],
+    "links": [
+      {
+        "source": "p1",
+        "target": "p1.1"
+      },
+      {
+        "source": "p1.1",
+        "target": "p1.1.1"
+      },
+      {
+        "source": "p1.1",
+        "target": "p1.1.2"
+      },
+      {
+        "source": "p1.1",
+        "target": "p1.1.3"
+      },
+      {
+        "source": "p1.1",
+        "target": "p1.1.4"
+      },
+      {
+        "source": "p1.1",
+        "target": "p1.1.5"
+      },
+      {
+        "source": "p1.1",
+        "target": "p1.1.6"
+      },
+      {
+        "source": "p1",
+        "target": "p1.2"
+      },
+      {
+        "source": "p1.2",
+        "target": "p1.2.1"
+      },
+      {
+        "source": "p1.2",
+        "target": "p1.2.2"
+      },
+      {
+        "source": "p1.2",
+        "target": "p1.2.3"
+      },
+      {
+        "source": "p1.2",
+        "target": "p1.2.4"
+      },
+      {
+        "source": "p1.2",
+        "target": "p1.2.5"
+      },
+      {
+        "source": "p1.2",
+        "target": "p1.2.6"
+      },
+      {
+        "source": "p1",
+        "target": "p1.3"
+      },
+      {
+        "source": "p1.3",
+        "target": "p1.3.1"
+      },
+      {
+        "source": "p1.3",
+        "target": "p1.3.2"
+      },
+      {
+        "source": "p1.3",
+        "target": "p1.3.3"
+      },
+      {
+        "source": "p1",
+        "target": "p1.4"
+      },
+      {
+        "source": "p1.4",
+        "target": "p1.4.1"
+      },
+      {
+        "source": "p1.4",
+        "target": "p1.4.2"
+      },
+      {
+        "source": "p1.4",
+        "target": "p1.4.3"
+      },
+      {
+        "source": "p1",
+        "target": "p1.5"
+      },
+      {
+        "source": "p1.5",
+        "target": "p1.5.1"
+      },
+      {
+        "source": "p1.5",
+        "target": "p1.5.2"
+      },
+      {
+        "source": "p1.5",
+        "target": "p1.5.3"
+      },
+      {
+        "source": "p1.5",
+        "target": "p1.5.4"
+      },
+      {
+        "source": "p1",
+        "target": "p1.6"
+      },
+      {
+        "source": "p1.6",
+        "target": "p1.6.1"
+      },
+      {
+        "source": "p1.6",
+        "target": "p1.6.2"
+      },
+      {
+        "source": "p1.6",
+        "target": "p1.6.3"
+      },
+      {
+        "source": "p1.6",
+        "target": "p1.6.4"
+      },
+      {
+        "source": "p1",
+        "target": "p1.7"
+      },
+      {
+        "source": "p1.7",
+        "target": "p1.7.1"
+      },
+      {
+        "source": "p1.7",
+        "target": "p1.7.2"
+      },
+      {
+        "source": "p1",
+        "target": "p1.8"
+      },
+      {
+        "source": "p1.8",
+        "target": "p1.8.1"
+      },
+      {
+        "source": "p1.8",
+        "target": "p1.8.2"
+      },
+      {
+        "source": "p1.8",
+        "target": "p1.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 2,
+    "nodes": [
+      {
+        "id": "p2",
+        "name": "第2位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p2.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p2.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p2.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p2.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p2.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p2.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p2.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p2.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p2.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p2.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p2.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p2.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p2.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p2.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p2.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 4.1
+      },
+      {
+        "id": "p2.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.7
+      },
+      {
+        "id": "p2.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 7.2
+      },
+      {
+        "id": "p2.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 7
+      },
+      {
+        "id": "p2.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 6.9
+      },
+      {
+        "id": "p2.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p2.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 4.7
+      },
+      {
+        "id": "p2.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 2.9
+      },
+      {
+        "id": "p2.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p2.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 3.9
+      },
+      {
+        "id": "p2.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 4.2
+      },
+      {
+        "id": "p2.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 3.1
+      },
+      {
+        "id": "p2.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 3.9
+      },
+      {
+        "id": "p2.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p2.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p2.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p2.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 7
+      },
+      {
+        "id": "p2.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 5.6
+      }
+    ],
+    "links": [
+      {
+        "source": "p2",
+        "target": "p2.1"
+      },
+      {
+        "source": "p2.1",
+        "target": "p2.1.1"
+      },
+      {
+        "source": "p2.1",
+        "target": "p2.1.2"
+      },
+      {
+        "source": "p2.1",
+        "target": "p2.1.3"
+      },
+      {
+        "source": "p2.1",
+        "target": "p2.1.4"
+      },
+      {
+        "source": "p2.1",
+        "target": "p2.1.5"
+      },
+      {
+        "source": "p2.1",
+        "target": "p2.1.6"
+      },
+      {
+        "source": "p2",
+        "target": "p2.2"
+      },
+      {
+        "source": "p2.2",
+        "target": "p2.2.1"
+      },
+      {
+        "source": "p2.2",
+        "target": "p2.2.2"
+      },
+      {
+        "source": "p2.2",
+        "target": "p2.2.3"
+      },
+      {
+        "source": "p2.2",
+        "target": "p2.2.4"
+      },
+      {
+        "source": "p2.2",
+        "target": "p2.2.5"
+      },
+      {
+        "source": "p2.2",
+        "target": "p2.2.6"
+      },
+      {
+        "source": "p2",
+        "target": "p2.3"
+      },
+      {
+        "source": "p2.3",
+        "target": "p2.3.1"
+      },
+      {
+        "source": "p2.3",
+        "target": "p2.3.2"
+      },
+      {
+        "source": "p2.3",
+        "target": "p2.3.3"
+      },
+      {
+        "source": "p2",
+        "target": "p2.4"
+      },
+      {
+        "source": "p2.4",
+        "target": "p2.4.1"
+      },
+      {
+        "source": "p2.4",
+        "target": "p2.4.2"
+      },
+      {
+        "source": "p2.4",
+        "target": "p2.4.3"
+      },
+      {
+        "source": "p2",
+        "target": "p2.5"
+      },
+      {
+        "source": "p2.5",
+        "target": "p2.5.1"
+      },
+      {
+        "source": "p2.5",
+        "target": "p2.5.2"
+      },
+      {
+        "source": "p2.5",
+        "target": "p2.5.3"
+      },
+      {
+        "source": "p2.5",
+        "target": "p2.5.4"
+      },
+      {
+        "source": "p2",
+        "target": "p2.6"
+      },
+      {
+        "source": "p2.6",
+        "target": "p2.6.1"
+      },
+      {
+        "source": "p2.6",
+        "target": "p2.6.2"
+      },
+      {
+        "source": "p2.6",
+        "target": "p2.6.3"
+      },
+      {
+        "source": "p2.6",
+        "target": "p2.6.4"
+      },
+      {
+        "source": "p2",
+        "target": "p2.7"
+      },
+      {
+        "source": "p2.7",
+        "target": "p2.7.1"
+      },
+      {
+        "source": "p2.7",
+        "target": "p2.7.2"
+      },
+      {
+        "source": "p2",
+        "target": "p2.8"
+      },
+      {
+        "source": "p2.8",
+        "target": "p2.8.1"
+      },
+      {
+        "source": "p2.8",
+        "target": "p2.8.2"
+      },
+      {
+        "source": "p2.8",
+        "target": "p2.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 3,
+    "nodes": [
+      {
+        "id": "p3",
+        "name": "第3位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p3.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p3.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p3.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p3.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p3.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p3.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p3.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p3.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p3.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p3.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p3.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p3.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p3.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p3.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 7.7
+      },
+      {
+        "id": "p3.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p3.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p3.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 8.2
+      },
+      {
+        "id": "p3.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 6.9
+      },
+      {
+        "id": "p3.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 6.9
+      },
+      {
+        "id": "p3.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p3.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 4.3
+      },
+      {
+        "id": "p3.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 7.2
+      },
+      {
+        "id": "p3.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p3.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 6.8
+      },
+      {
+        "id": "p3.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p3.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p3.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 5.5
+      },
+      {
+        "id": "p3.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 3.2
+      },
+      {
+        "id": "p3.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p3.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 5.1
+      },
+      {
+        "id": "p3.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 3.4
+      },
+      {
+        "id": "p3.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.9
+      }
+    ],
+    "links": [
+      {
+        "source": "p3",
+        "target": "p3.1"
+      },
+      {
+        "source": "p3.1",
+        "target": "p3.1.1"
+      },
+      {
+        "source": "p3.1",
+        "target": "p3.1.2"
+      },
+      {
+        "source": "p3.1",
+        "target": "p3.1.3"
+      },
+      {
+        "source": "p3.1",
+        "target": "p3.1.4"
+      },
+      {
+        "source": "p3.1",
+        "target": "p3.1.5"
+      },
+      {
+        "source": "p3.1",
+        "target": "p3.1.6"
+      },
+      {
+        "source": "p3",
+        "target": "p3.2"
+      },
+      {
+        "source": "p3.2",
+        "target": "p3.2.1"
+      },
+      {
+        "source": "p3.2",
+        "target": "p3.2.2"
+      },
+      {
+        "source": "p3.2",
+        "target": "p3.2.3"
+      },
+      {
+        "source": "p3.2",
+        "target": "p3.2.4"
+      },
+      {
+        "source": "p3.2",
+        "target": "p3.2.5"
+      },
+      {
+        "source": "p3.2",
+        "target": "p3.2.6"
+      },
+      {
+        "source": "p3",
+        "target": "p3.3"
+      },
+      {
+        "source": "p3.3",
+        "target": "p3.3.1"
+      },
+      {
+        "source": "p3.3",
+        "target": "p3.3.2"
+      },
+      {
+        "source": "p3.3",
+        "target": "p3.3.3"
+      },
+      {
+        "source": "p3",
+        "target": "p3.4"
+      },
+      {
+        "source": "p3.4",
+        "target": "p3.4.1"
+      },
+      {
+        "source": "p3.4",
+        "target": "p3.4.2"
+      },
+      {
+        "source": "p3.4",
+        "target": "p3.4.3"
+      },
+      {
+        "source": "p3",
+        "target": "p3.5"
+      },
+      {
+        "source": "p3.5",
+        "target": "p3.5.1"
+      },
+      {
+        "source": "p3.5",
+        "target": "p3.5.2"
+      },
+      {
+        "source": "p3.5",
+        "target": "p3.5.3"
+      },
+      {
+        "source": "p3.5",
+        "target": "p3.5.4"
+      },
+      {
+        "source": "p3",
+        "target": "p3.6"
+      },
+      {
+        "source": "p3.6",
+        "target": "p3.6.1"
+      },
+      {
+        "source": "p3.6",
+        "target": "p3.6.2"
+      },
+      {
+        "source": "p3.6",
+        "target": "p3.6.3"
+      },
+      {
+        "source": "p3.6",
+        "target": "p3.6.4"
+      },
+      {
+        "source": "p3",
+        "target": "p3.7"
+      },
+      {
+        "source": "p3.7",
+        "target": "p3.7.1"
+      },
+      {
+        "source": "p3.7",
+        "target": "p3.7.2"
+      },
+      {
+        "source": "p3",
+        "target": "p3.8"
+      },
+      {
+        "source": "p3.8",
+        "target": "p3.8.1"
+      },
+      {
+        "source": "p3.8",
+        "target": "p3.8.2"
+      },
+      {
+        "source": "p3.8",
+        "target": "p3.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 4,
+    "nodes": [
+      {
+        "id": "p4",
+        "name": "第4位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p4.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p4.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p4.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p4.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p4.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p4.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p4.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p4.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p4.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p4.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p4.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p4.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p4.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p4.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p4.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 4.7
+      },
+      {
+        "id": "p4.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.4
+      },
+      {
+        "id": "p4.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 6.9
+      },
+      {
+        "id": "p4.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 5.4
+      },
+      {
+        "id": "p4.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 5.7
+      },
+      {
+        "id": "p4.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 4.5
+      },
+      {
+        "id": "p4.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p4.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p4.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p4.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 4.5
+      },
+      {
+        "id": "p4.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 3.4
+      },
+      {
+        "id": "p4.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p4.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p4.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 3.8
+      },
+      {
+        "id": "p4.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p4.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 5.1
+      },
+      {
+        "id": "p4.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 3.4
+      },
+      {
+        "id": "p4.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.2
+      }
+    ],
+    "links": [
+      {
+        "source": "p4",
+        "target": "p4.1"
+      },
+      {
+        "source": "p4.1",
+        "target": "p4.1.1"
+      },
+      {
+        "source": "p4.1",
+        "target": "p4.1.2"
+      },
+      {
+        "source": "p4.1",
+        "target": "p4.1.3"
+      },
+      {
+        "source": "p4.1",
+        "target": "p4.1.4"
+      },
+      {
+        "source": "p4.1",
+        "target": "p4.1.5"
+      },
+      {
+        "source": "p4.1",
+        "target": "p4.1.6"
+      },
+      {
+        "source": "p4",
+        "target": "p4.2"
+      },
+      {
+        "source": "p4.2",
+        "target": "p4.2.1"
+      },
+      {
+        "source": "p4.2",
+        "target": "p4.2.2"
+      },
+      {
+        "source": "p4.2",
+        "target": "p4.2.3"
+      },
+      {
+        "source": "p4.2",
+        "target": "p4.2.4"
+      },
+      {
+        "source": "p4.2",
+        "target": "p4.2.5"
+      },
+      {
+        "source": "p4.2",
+        "target": "p4.2.6"
+      },
+      {
+        "source": "p4",
+        "target": "p4.3"
+      },
+      {
+        "source": "p4.3",
+        "target": "p4.3.1"
+      },
+      {
+        "source": "p4.3",
+        "target": "p4.3.2"
+      },
+      {
+        "source": "p4.3",
+        "target": "p4.3.3"
+      },
+      {
+        "source": "p4",
+        "target": "p4.4"
+      },
+      {
+        "source": "p4.4",
+        "target": "p4.4.1"
+      },
+      {
+        "source": "p4.4",
+        "target": "p4.4.2"
+      },
+      {
+        "source": "p4.4",
+        "target": "p4.4.3"
+      },
+      {
+        "source": "p4",
+        "target": "p4.5"
+      },
+      {
+        "source": "p4.5",
+        "target": "p4.5.1"
+      },
+      {
+        "source": "p4.5",
+        "target": "p4.5.2"
+      },
+      {
+        "source": "p4.5",
+        "target": "p4.5.3"
+      },
+      {
+        "source": "p4.5",
+        "target": "p4.5.4"
+      },
+      {
+        "source": "p4",
+        "target": "p4.6"
+      },
+      {
+        "source": "p4.6",
+        "target": "p4.6.1"
+      },
+      {
+        "source": "p4.6",
+        "target": "p4.6.2"
+      },
+      {
+        "source": "p4.6",
+        "target": "p4.6.3"
+      },
+      {
+        "source": "p4.6",
+        "target": "p4.6.4"
+      },
+      {
+        "source": "p4",
+        "target": "p4.7"
+      },
+      {
+        "source": "p4.7",
+        "target": "p4.7.1"
+      },
+      {
+        "source": "p4.7",
+        "target": "p4.7.2"
+      },
+      {
+        "source": "p4",
+        "target": "p4.8"
+      },
+      {
+        "source": "p4.8",
+        "target": "p4.8.1"
+      },
+      {
+        "source": "p4.8",
+        "target": "p4.8.2"
+      },
+      {
+        "source": "p4.8",
+        "target": "p4.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 5,
+    "nodes": [
+      {
+        "id": "p5",
+        "name": "第5位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p5.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p5.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p5.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p5.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p5.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p5.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p5.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p5.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p5.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p5.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p5.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p5.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p5.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 4.5
+      },
+      {
+        "id": "p5.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6
+      },
+      {
+        "id": "p5.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 6
+      },
+      {
+        "id": "p5.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.6
+      },
+      {
+        "id": "p5.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 4.1
+      },
+      {
+        "id": "p5.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 6.3
+      },
+      {
+        "id": "p5.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p5.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p5.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p5.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 6.6
+      },
+      {
+        "id": "p5.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.2
+      },
+      {
+        "id": "p5.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p5.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 2.6
+      },
+      {
+        "id": "p5.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 2.3
+      },
+      {
+        "id": "p5.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p5.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 7.2
+      },
+      {
+        "id": "p5.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p5.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 4.8
+      },
+      {
+        "id": "p5.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 1.5
+      },
+      {
+        "id": "p5.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.2
+      }
+    ],
+    "links": [
+      {
+        "source": "p5",
+        "target": "p5.1"
+      },
+      {
+        "source": "p5.1",
+        "target": "p5.1.1"
+      },
+      {
+        "source": "p5.1",
+        "target": "p5.1.2"
+      },
+      {
+        "source": "p5.1",
+        "target": "p5.1.3"
+      },
+      {
+        "source": "p5.1",
+        "target": "p5.1.4"
+      },
+      {
+        "source": "p5.1",
+        "target": "p5.1.5"
+      },
+      {
+        "source": "p5.1",
+        "target": "p5.1.6"
+      },
+      {
+        "source": "p5",
+        "target": "p5.2"
+      },
+      {
+        "source": "p5.2",
+        "target": "p5.2.1"
+      },
+      {
+        "source": "p5.2",
+        "target": "p5.2.2"
+      },
+      {
+        "source": "p5.2",
+        "target": "p5.2.3"
+      },
+      {
+        "source": "p5.2",
+        "target": "p5.2.4"
+      },
+      {
+        "source": "p5.2",
+        "target": "p5.2.5"
+      },
+      {
+        "source": "p5.2",
+        "target": "p5.2.6"
+      },
+      {
+        "source": "p5",
+        "target": "p5.3"
+      },
+      {
+        "source": "p5.3",
+        "target": "p5.3.1"
+      },
+      {
+        "source": "p5.3",
+        "target": "p5.3.2"
+      },
+      {
+        "source": "p5.3",
+        "target": "p5.3.3"
+      },
+      {
+        "source": "p5",
+        "target": "p5.4"
+      },
+      {
+        "source": "p5.4",
+        "target": "p5.4.1"
+      },
+      {
+        "source": "p5.4",
+        "target": "p5.4.2"
+      },
+      {
+        "source": "p5.4",
+        "target": "p5.4.3"
+      },
+      {
+        "source": "p5",
+        "target": "p5.5"
+      },
+      {
+        "source": "p5.5",
+        "target": "p5.5.1"
+      },
+      {
+        "source": "p5.5",
+        "target": "p5.5.2"
+      },
+      {
+        "source": "p5.5",
+        "target": "p5.5.3"
+      },
+      {
+        "source": "p5.5",
+        "target": "p5.5.4"
+      },
+      {
+        "source": "p5",
+        "target": "p5.6"
+      },
+      {
+        "source": "p5.6",
+        "target": "p5.6.1"
+      },
+      {
+        "source": "p5.6",
+        "target": "p5.6.2"
+      },
+      {
+        "source": "p5.6",
+        "target": "p5.6.3"
+      },
+      {
+        "source": "p5.6",
+        "target": "p5.6.4"
+      },
+      {
+        "source": "p5",
+        "target": "p5.7"
+      },
+      {
+        "source": "p5.7",
+        "target": "p5.7.1"
+      },
+      {
+        "source": "p5.7",
+        "target": "p5.7.2"
+      },
+      {
+        "source": "p5",
+        "target": "p5.8"
+      },
+      {
+        "source": "p5.8",
+        "target": "p5.8.1"
+      },
+      {
+        "source": "p5.8",
+        "target": "p5.8.2"
+      },
+      {
+        "source": "p5.8",
+        "target": "p5.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 6,
+    "nodes": [
+      {
+        "id": "p6",
+        "name": "第6位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p6.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p6.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p6.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p6.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p6.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p6.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p6.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p6.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p6.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p6.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p6.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p6.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p6.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p6.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p6.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p6.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.9
+      },
+      {
+        "id": "p6.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 4.7
+      },
+      {
+        "id": "p6.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 4.7
+      },
+      {
+        "id": "p6.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p6.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 6.5
+      },
+      {
+        "id": "p6.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 5.7
+      },
+      {
+        "id": "p6.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 6.9
+      },
+      {
+        "id": "p6.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p6.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 8
+      },
+      {
+        "id": "p6.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p6.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 3.8
+      },
+      {
+        "id": "p6.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 5.5
+      },
+      {
+        "id": "p6.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 6.5
+      },
+      {
+        "id": "p6.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p6.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 3.5
+      },
+      {
+        "id": "p6.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 4.6
+      },
+      {
+        "id": "p6.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.9
+      }
+    ],
+    "links": [
+      {
+        "source": "p6",
+        "target": "p6.1"
+      },
+      {
+        "source": "p6.1",
+        "target": "p6.1.1"
+      },
+      {
+        "source": "p6.1",
+        "target": "p6.1.2"
+      },
+      {
+        "source": "p6.1",
+        "target": "p6.1.3"
+      },
+      {
+        "source": "p6.1",
+        "target": "p6.1.4"
+      },
+      {
+        "source": "p6.1",
+        "target": "p6.1.5"
+      },
+      {
+        "source": "p6.1",
+        "target": "p6.1.6"
+      },
+      {
+        "source": "p6",
+        "target": "p6.2"
+      },
+      {
+        "source": "p6.2",
+        "target": "p6.2.1"
+      },
+      {
+        "source": "p6.2",
+        "target": "p6.2.2"
+      },
+      {
+        "source": "p6.2",
+        "target": "p6.2.3"
+      },
+      {
+        "source": "p6.2",
+        "target": "p6.2.4"
+      },
+      {
+        "source": "p6.2",
+        "target": "p6.2.5"
+      },
+      {
+        "source": "p6.2",
+        "target": "p6.2.6"
+      },
+      {
+        "source": "p6",
+        "target": "p6.3"
+      },
+      {
+        "source": "p6.3",
+        "target": "p6.3.1"
+      },
+      {
+        "source": "p6.3",
+        "target": "p6.3.2"
+      },
+      {
+        "source": "p6.3",
+        "target": "p6.3.3"
+      },
+      {
+        "source": "p6",
+        "target": "p6.4"
+      },
+      {
+        "source": "p6.4",
+        "target": "p6.4.1"
+      },
+      {
+        "source": "p6.4",
+        "target": "p6.4.2"
+      },
+      {
+        "source": "p6.4",
+        "target": "p6.4.3"
+      },
+      {
+        "source": "p6",
+        "target": "p6.5"
+      },
+      {
+        "source": "p6.5",
+        "target": "p6.5.1"
+      },
+      {
+        "source": "p6.5",
+        "target": "p6.5.2"
+      },
+      {
+        "source": "p6.5",
+        "target": "p6.5.3"
+      },
+      {
+        "source": "p6.5",
+        "target": "p6.5.4"
+      },
+      {
+        "source": "p6",
+        "target": "p6.6"
+      },
+      {
+        "source": "p6.6",
+        "target": "p6.6.1"
+      },
+      {
+        "source": "p6.6",
+        "target": "p6.6.2"
+      },
+      {
+        "source": "p6.6",
+        "target": "p6.6.3"
+      },
+      {
+        "source": "p6.6",
+        "target": "p6.6.4"
+      },
+      {
+        "source": "p6",
+        "target": "p6.7"
+      },
+      {
+        "source": "p6.7",
+        "target": "p6.7.1"
+      },
+      {
+        "source": "p6.7",
+        "target": "p6.7.2"
+      },
+      {
+        "source": "p6",
+        "target": "p6.8"
+      },
+      {
+        "source": "p6.8",
+        "target": "p6.8.1"
+      },
+      {
+        "source": "p6.8",
+        "target": "p6.8.2"
+      },
+      {
+        "source": "p6.8",
+        "target": "p6.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 7,
+    "nodes": [
+      {
+        "id": "p7",
+        "name": "第7位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p7.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p7.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p7.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p7.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p7.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p7.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p7.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p7.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p7.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p7.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p7.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p7.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p7.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 8.3
+      },
+      {
+        "id": "p7.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p7.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 3.1
+      },
+      {
+        "id": "p7.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 4.3
+      },
+      {
+        "id": "p7.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 8.6
+      },
+      {
+        "id": "p7.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 8.1
+      },
+      {
+        "id": "p7.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 7.7
+      },
+      {
+        "id": "p7.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 7.4
+      },
+      {
+        "id": "p7.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 4.1
+      },
+      {
+        "id": "p7.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 3.8
+      },
+      {
+        "id": "p7.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p7.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p7.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p7.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 6
+      },
+      {
+        "id": "p7.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 7
+      },
+      {
+        "id": "p7.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 6.5
+      },
+      {
+        "id": "p7.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p7.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p7.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p7.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 5.6
+      }
+    ],
+    "links": [
+      {
+        "source": "p7",
+        "target": "p7.1"
+      },
+      {
+        "source": "p7.1",
+        "target": "p7.1.1"
+      },
+      {
+        "source": "p7.1",
+        "target": "p7.1.2"
+      },
+      {
+        "source": "p7.1",
+        "target": "p7.1.3"
+      },
+      {
+        "source": "p7.1",
+        "target": "p7.1.4"
+      },
+      {
+        "source": "p7.1",
+        "target": "p7.1.5"
+      },
+      {
+        "source": "p7.1",
+        "target": "p7.1.6"
+      },
+      {
+        "source": "p7",
+        "target": "p7.2"
+      },
+      {
+        "source": "p7.2",
+        "target": "p7.2.1"
+      },
+      {
+        "source": "p7.2",
+        "target": "p7.2.2"
+      },
+      {
+        "source": "p7.2",
+        "target": "p7.2.3"
+      },
+      {
+        "source": "p7.2",
+        "target": "p7.2.4"
+      },
+      {
+        "source": "p7.2",
+        "target": "p7.2.5"
+      },
+      {
+        "source": "p7.2",
+        "target": "p7.2.6"
+      },
+      {
+        "source": "p7",
+        "target": "p7.3"
+      },
+      {
+        "source": "p7.3",
+        "target": "p7.3.1"
+      },
+      {
+        "source": "p7.3",
+        "target": "p7.3.2"
+      },
+      {
+        "source": "p7.3",
+        "target": "p7.3.3"
+      },
+      {
+        "source": "p7",
+        "target": "p7.4"
+      },
+      {
+        "source": "p7.4",
+        "target": "p7.4.1"
+      },
+      {
+        "source": "p7.4",
+        "target": "p7.4.2"
+      },
+      {
+        "source": "p7.4",
+        "target": "p7.4.3"
+      },
+      {
+        "source": "p7",
+        "target": "p7.5"
+      },
+      {
+        "source": "p7.5",
+        "target": "p7.5.1"
+      },
+      {
+        "source": "p7.5",
+        "target": "p7.5.2"
+      },
+      {
+        "source": "p7.5",
+        "target": "p7.5.3"
+      },
+      {
+        "source": "p7.5",
+        "target": "p7.5.4"
+      },
+      {
+        "source": "p7",
+        "target": "p7.6"
+      },
+      {
+        "source": "p7.6",
+        "target": "p7.6.1"
+      },
+      {
+        "source": "p7.6",
+        "target": "p7.6.2"
+      },
+      {
+        "source": "p7.6",
+        "target": "p7.6.3"
+      },
+      {
+        "source": "p7.6",
+        "target": "p7.6.4"
+      },
+      {
+        "source": "p7",
+        "target": "p7.7"
+      },
+      {
+        "source": "p7.7",
+        "target": "p7.7.1"
+      },
+      {
+        "source": "p7.7",
+        "target": "p7.7.2"
+      },
+      {
+        "source": "p7",
+        "target": "p7.8"
+      },
+      {
+        "source": "p7.8",
+        "target": "p7.8.1"
+      },
+      {
+        "source": "p7.8",
+        "target": "p7.8.2"
+      },
+      {
+        "source": "p7.8",
+        "target": "p7.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 8,
+    "nodes": [
+      {
+        "id": "p8",
+        "name": "第8位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p8.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p8.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p8.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p8.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p8.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p8.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p8.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p8.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p8.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p8.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p8.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p8.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p8.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p8.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p8.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 7.5
+      },
+      {
+        "id": "p8.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p8.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p8.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 4.4
+      },
+      {
+        "id": "p8.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p8.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p8.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p8.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 7.3
+      },
+      {
+        "id": "p8.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p8.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 3.3
+      },
+      {
+        "id": "p8.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p8.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 6
+      },
+      {
+        "id": "p8.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 3.2
+      },
+      {
+        "id": "p8.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 7.2
+      },
+      {
+        "id": "p8.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p8.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 5.6
+      },
+      {
+        "id": "p8.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 7
+      },
+      {
+        "id": "p8.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 4.9
+      }
+    ],
+    "links": [
+      {
+        "source": "p8",
+        "target": "p8.1"
+      },
+      {
+        "source": "p8.1",
+        "target": "p8.1.1"
+      },
+      {
+        "source": "p8.1",
+        "target": "p8.1.2"
+      },
+      {
+        "source": "p8.1",
+        "target": "p8.1.3"
+      },
+      {
+        "source": "p8.1",
+        "target": "p8.1.4"
+      },
+      {
+        "source": "p8.1",
+        "target": "p8.1.5"
+      },
+      {
+        "source": "p8.1",
+        "target": "p8.1.6"
+      },
+      {
+        "source": "p8",
+        "target": "p8.2"
+      },
+      {
+        "source": "p8.2",
+        "target": "p8.2.1"
+      },
+      {
+        "source": "p8.2",
+        "target": "p8.2.2"
+      },
+      {
+        "source": "p8.2",
+        "target": "p8.2.3"
+      },
+      {
+        "source": "p8.2",
+        "target": "p8.2.4"
+      },
+      {
+        "source": "p8.2",
+        "target": "p8.2.5"
+      },
+      {
+        "source": "p8.2",
+        "target": "p8.2.6"
+      },
+      {
+        "source": "p8",
+        "target": "p8.3"
+      },
+      {
+        "source": "p8.3",
+        "target": "p8.3.1"
+      },
+      {
+        "source": "p8.3",
+        "target": "p8.3.2"
+      },
+      {
+        "source": "p8.3",
+        "target": "p8.3.3"
+      },
+      {
+        "source": "p8",
+        "target": "p8.4"
+      },
+      {
+        "source": "p8.4",
+        "target": "p8.4.1"
+      },
+      {
+        "source": "p8.4",
+        "target": "p8.4.2"
+      },
+      {
+        "source": "p8.4",
+        "target": "p8.4.3"
+      },
+      {
+        "source": "p8",
+        "target": "p8.5"
+      },
+      {
+        "source": "p8.5",
+        "target": "p8.5.1"
+      },
+      {
+        "source": "p8.5",
+        "target": "p8.5.2"
+      },
+      {
+        "source": "p8.5",
+        "target": "p8.5.3"
+      },
+      {
+        "source": "p8.5",
+        "target": "p8.5.4"
+      },
+      {
+        "source": "p8",
+        "target": "p8.6"
+      },
+      {
+        "source": "p8.6",
+        "target": "p8.6.1"
+      },
+      {
+        "source": "p8.6",
+        "target": "p8.6.2"
+      },
+      {
+        "source": "p8.6",
+        "target": "p8.6.3"
+      },
+      {
+        "source": "p8.6",
+        "target": "p8.6.4"
+      },
+      {
+        "source": "p8",
+        "target": "p8.7"
+      },
+      {
+        "source": "p8.7",
+        "target": "p8.7.1"
+      },
+      {
+        "source": "p8.7",
+        "target": "p8.7.2"
+      },
+      {
+        "source": "p8",
+        "target": "p8.8"
+      },
+      {
+        "source": "p8.8",
+        "target": "p8.8.1"
+      },
+      {
+        "source": "p8.8",
+        "target": "p8.8.2"
+      },
+      {
+        "source": "p8.8",
+        "target": "p8.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 9,
+    "nodes": [
+      {
+        "id": "p9",
+        "name": "第9位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p9.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p9.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p9.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p9.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p9.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p9.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p9.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p9.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p9.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p9.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p9.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p9.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p9.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p9.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 6.4
+      },
+      {
+        "id": "p9.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p9.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p9.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 4.5
+      },
+      {
+        "id": "p9.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 3.7
+      },
+      {
+        "id": "p9.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p9.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 6.4
+      },
+      {
+        "id": "p9.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 4.7
+      },
+      {
+        "id": "p9.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 7
+      },
+      {
+        "id": "p9.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p9.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 3.9
+      },
+      {
+        "id": "p9.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p9.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p9.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 7
+      },
+      {
+        "id": "p9.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p9.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p9.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 4.6
+      },
+      {
+        "id": "p9.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 5.2
+      },
+      {
+        "id": "p9.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 5.6
+      }
+    ],
+    "links": [
+      {
+        "source": "p9",
+        "target": "p9.1"
+      },
+      {
+        "source": "p9.1",
+        "target": "p9.1.1"
+      },
+      {
+        "source": "p9.1",
+        "target": "p9.1.2"
+      },
+      {
+        "source": "p9.1",
+        "target": "p9.1.3"
+      },
+      {
+        "source": "p9.1",
+        "target": "p9.1.4"
+      },
+      {
+        "source": "p9.1",
+        "target": "p9.1.5"
+      },
+      {
+        "source": "p9.1",
+        "target": "p9.1.6"
+      },
+      {
+        "source": "p9",
+        "target": "p9.2"
+      },
+      {
+        "source": "p9.2",
+        "target": "p9.2.1"
+      },
+      {
+        "source": "p9.2",
+        "target": "p9.2.2"
+      },
+      {
+        "source": "p9.2",
+        "target": "p9.2.3"
+      },
+      {
+        "source": "p9.2",
+        "target": "p9.2.4"
+      },
+      {
+        "source": "p9.2",
+        "target": "p9.2.5"
+      },
+      {
+        "source": "p9.2",
+        "target": "p9.2.6"
+      },
+      {
+        "source": "p9",
+        "target": "p9.3"
+      },
+      {
+        "source": "p9.3",
+        "target": "p9.3.1"
+      },
+      {
+        "source": "p9.3",
+        "target": "p9.3.2"
+      },
+      {
+        "source": "p9.3",
+        "target": "p9.3.3"
+      },
+      {
+        "source": "p9",
+        "target": "p9.4"
+      },
+      {
+        "source": "p9.4",
+        "target": "p9.4.1"
+      },
+      {
+        "source": "p9.4",
+        "target": "p9.4.2"
+      },
+      {
+        "source": "p9.4",
+        "target": "p9.4.3"
+      },
+      {
+        "source": "p9",
+        "target": "p9.5"
+      },
+      {
+        "source": "p9.5",
+        "target": "p9.5.1"
+      },
+      {
+        "source": "p9.5",
+        "target": "p9.5.2"
+      },
+      {
+        "source": "p9.5",
+        "target": "p9.5.3"
+      },
+      {
+        "source": "p9.5",
+        "target": "p9.5.4"
+      },
+      {
+        "source": "p9",
+        "target": "p9.6"
+      },
+      {
+        "source": "p9.6",
+        "target": "p9.6.1"
+      },
+      {
+        "source": "p9.6",
+        "target": "p9.6.2"
+      },
+      {
+        "source": "p9.6",
+        "target": "p9.6.3"
+      },
+      {
+        "source": "p9.6",
+        "target": "p9.6.4"
+      },
+      {
+        "source": "p9",
+        "target": "p9.7"
+      },
+      {
+        "source": "p9.7",
+        "target": "p9.7.1"
+      },
+      {
+        "source": "p9.7",
+        "target": "p9.7.2"
+      },
+      {
+        "source": "p9",
+        "target": "p9.8"
+      },
+      {
+        "source": "p9.8",
+        "target": "p9.8.1"
+      },
+      {
+        "source": "p9.8",
+        "target": "p9.8.2"
+      },
+      {
+        "source": "p9.8",
+        "target": "p9.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 10,
+    "nodes": [
+      {
+        "id": "p10",
+        "name": "第10位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p10.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p10.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p10.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p10.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p10.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p10.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p10.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p10.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p10.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p10.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p10.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p10.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 1
+      },
+      {
+        "id": "p10.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 6.1
+      },
+      {
+        "id": "p10.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p10.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p10.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 5.7
+      },
+      {
+        "id": "p10.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p10.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p10.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 5.5
+      },
+      {
+        "id": "p10.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p10.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p10.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 6.4
+      },
+      {
+        "id": "p10.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 4.9
+      },
+      {
+        "id": "p10.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 5.6
+      },
+      {
+        "id": "p10.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p10.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p10.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p10.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 3.2
+      },
+      {
+        "id": "p10.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p10.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 7.3
+      },
+      {
+        "id": "p10.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p10.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.2
+      }
+    ],
+    "links": [
+      {
+        "source": "p10",
+        "target": "p10.1"
+      },
+      {
+        "source": "p10.1",
+        "target": "p10.1.1"
+      },
+      {
+        "source": "p10.1",
+        "target": "p10.1.2"
+      },
+      {
+        "source": "p10.1",
+        "target": "p10.1.3"
+      },
+      {
+        "source": "p10.1",
+        "target": "p10.1.4"
+      },
+      {
+        "source": "p10.1",
+        "target": "p10.1.5"
+      },
+      {
+        "source": "p10.1",
+        "target": "p10.1.6"
+      },
+      {
+        "source": "p10",
+        "target": "p10.2"
+      },
+      {
+        "source": "p10.2",
+        "target": "p10.2.1"
+      },
+      {
+        "source": "p10.2",
+        "target": "p10.2.2"
+      },
+      {
+        "source": "p10.2",
+        "target": "p10.2.3"
+      },
+      {
+        "source": "p10.2",
+        "target": "p10.2.4"
+      },
+      {
+        "source": "p10.2",
+        "target": "p10.2.5"
+      },
+      {
+        "source": "p10.2",
+        "target": "p10.2.6"
+      },
+      {
+        "source": "p10",
+        "target": "p10.3"
+      },
+      {
+        "source": "p10.3",
+        "target": "p10.3.1"
+      },
+      {
+        "source": "p10.3",
+        "target": "p10.3.2"
+      },
+      {
+        "source": "p10.3",
+        "target": "p10.3.3"
+      },
+      {
+        "source": "p10",
+        "target": "p10.4"
+      },
+      {
+        "source": "p10.4",
+        "target": "p10.4.1"
+      },
+      {
+        "source": "p10.4",
+        "target": "p10.4.2"
+      },
+      {
+        "source": "p10.4",
+        "target": "p10.4.3"
+      },
+      {
+        "source": "p10",
+        "target": "p10.5"
+      },
+      {
+        "source": "p10.5",
+        "target": "p10.5.1"
+      },
+      {
+        "source": "p10.5",
+        "target": "p10.5.2"
+      },
+      {
+        "source": "p10.5",
+        "target": "p10.5.3"
+      },
+      {
+        "source": "p10.5",
+        "target": "p10.5.4"
+      },
+      {
+        "source": "p10",
+        "target": "p10.6"
+      },
+      {
+        "source": "p10.6",
+        "target": "p10.6.1"
+      },
+      {
+        "source": "p10.6",
+        "target": "p10.6.2"
+      },
+      {
+        "source": "p10.6",
+        "target": "p10.6.3"
+      },
+      {
+        "source": "p10.6",
+        "target": "p10.6.4"
+      },
+      {
+        "source": "p10",
+        "target": "p10.7"
+      },
+      {
+        "source": "p10.7",
+        "target": "p10.7.1"
+      },
+      {
+        "source": "p10.7",
+        "target": "p10.7.2"
+      },
+      {
+        "source": "p10",
+        "target": "p10.8"
+      },
+      {
+        "source": "p10.8",
+        "target": "p10.8.1"
+      },
+      {
+        "source": "p10.8",
+        "target": "p10.8.2"
+      },
+      {
+        "source": "p10.8",
+        "target": "p10.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 11,
+    "nodes": [
+      {
+        "id": "p11",
+        "name": "第11位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p11.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p11.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p11.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p11.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p11.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p11.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p11.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p11.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p11.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p11.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p11.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 2
+      },
+      {
+        "id": "p11.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p11.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 5.4
+      },
+      {
+        "id": "p11.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p11.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 6.6
+      },
+      {
+        "id": "p11.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 4.5
+      },
+      {
+        "id": "p11.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 4.3
+      },
+      {
+        "id": "p11.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 7.1
+      },
+      {
+        "id": "p11.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 6.4
+      },
+      {
+        "id": "p11.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p11.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 3.3
+      },
+      {
+        "id": "p11.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 6.5
+      },
+      {
+        "id": "p11.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 6.2
+      },
+      {
+        "id": "p11.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 7.4
+      },
+      {
+        "id": "p11.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p11.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 6.7
+      },
+      {
+        "id": "p11.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 5.5
+      },
+      {
+        "id": "p11.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 5.9
+      },
+      {
+        "id": "p11.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p11.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 4.6
+      },
+      {
+        "id": "p11.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p11.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 6.2
+      }
+    ],
+    "links": [
+      {
+        "source": "p11",
+        "target": "p11.1"
+      },
+      {
+        "source": "p11.1",
+        "target": "p11.1.1"
+      },
+      {
+        "source": "p11.1",
+        "target": "p11.1.2"
+      },
+      {
+        "source": "p11.1",
+        "target": "p11.1.3"
+      },
+      {
+        "source": "p11.1",
+        "target": "p11.1.4"
+      },
+      {
+        "source": "p11.1",
+        "target": "p11.1.5"
+      },
+      {
+        "source": "p11.1",
+        "target": "p11.1.6"
+      },
+      {
+        "source": "p11",
+        "target": "p11.2"
+      },
+      {
+        "source": "p11.2",
+        "target": "p11.2.1"
+      },
+      {
+        "source": "p11.2",
+        "target": "p11.2.2"
+      },
+      {
+        "source": "p11.2",
+        "target": "p11.2.3"
+      },
+      {
+        "source": "p11.2",
+        "target": "p11.2.4"
+      },
+      {
+        "source": "p11.2",
+        "target": "p11.2.5"
+      },
+      {
+        "source": "p11.2",
+        "target": "p11.2.6"
+      },
+      {
+        "source": "p11",
+        "target": "p11.3"
+      },
+      {
+        "source": "p11.3",
+        "target": "p11.3.1"
+      },
+      {
+        "source": "p11.3",
+        "target": "p11.3.2"
+      },
+      {
+        "source": "p11.3",
+        "target": "p11.3.3"
+      },
+      {
+        "source": "p11",
+        "target": "p11.4"
+      },
+      {
+        "source": "p11.4",
+        "target": "p11.4.1"
+      },
+      {
+        "source": "p11.4",
+        "target": "p11.4.2"
+      },
+      {
+        "source": "p11.4",
+        "target": "p11.4.3"
+      },
+      {
+        "source": "p11",
+        "target": "p11.5"
+      },
+      {
+        "source": "p11.5",
+        "target": "p11.5.1"
+      },
+      {
+        "source": "p11.5",
+        "target": "p11.5.2"
+      },
+      {
+        "source": "p11.5",
+        "target": "p11.5.3"
+      },
+      {
+        "source": "p11.5",
+        "target": "p11.5.4"
+      },
+      {
+        "source": "p11",
+        "target": "p11.6"
+      },
+      {
+        "source": "p11.6",
+        "target": "p11.6.1"
+      },
+      {
+        "source": "p11.6",
+        "target": "p11.6.2"
+      },
+      {
+        "source": "p11.6",
+        "target": "p11.6.3"
+      },
+      {
+        "source": "p11.6",
+        "target": "p11.6.4"
+      },
+      {
+        "source": "p11",
+        "target": "p11.7"
+      },
+      {
+        "source": "p11.7",
+        "target": "p11.7.1"
+      },
+      {
+        "source": "p11.7",
+        "target": "p11.7.2"
+      },
+      {
+        "source": "p11",
+        "target": "p11.8"
+      },
+      {
+        "source": "p11.8",
+        "target": "p11.8.1"
+      },
+      {
+        "source": "p11.8",
+        "target": "p11.8.2"
+      },
+      {
+        "source": "p11.8",
+        "target": "p11.8.3"
+      }
+    ]
+  },
+  {
+    "personId": 12,
+    "nodes": [
+      {
+        "id": "p12",
+        "name": "第12位人員",
+        "level": 0,
+        "score": null
+      },
+      {
+        "id": "p12.1",
+        "name": "目標驅動職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.1.1",
+        "name": "建立方向",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.1.2",
+        "name": "發展架構",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.1.3",
+        "name": "給予支持協助",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.1.4",
+        "name": "促成共識",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.1.5",
+        "name": "共同參與",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.1.6",
+        "name": "分享重要資訊",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.2",
+        "name": "價值觀影響職能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.2.1",
+        "name": "選擇有效的影響力方法",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p12.2.2",
+        "name": "提供有信服力的論點",
+        "level": 2,
+        "score": 4
+      },
+      {
+        "id": "p12.2.3",
+        "name": "澄清現況",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p12.2.4",
+        "name": "展現人際技巧",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.2.5",
+        "name": "共商解決方案",
+        "level": 2,
+        "score": 3
+      },
+      {
+        "id": "p12.2.6",
+        "name": "將承諾付諸行動",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.3",
+        "name": "實現目標",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.3.1",
+        "name": "自我驅動力",
+        "level": 2,
+        "score": 3.7
+      },
+      {
+        "id": "p12.3.2",
+        "name": "可靠性",
+        "level": 2,
+        "score": 4.6
+      },
+      {
+        "id": "p12.3.3",
+        "name": "合作導向",
+        "level": 2,
+        "score": 8
+      },
+      {
+        "id": "p12.4",
+        "name": "領導風格",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.4.1",
+        "name": "輔導意願",
+        "level": 2,
+        "score": 6.3
+      },
+      {
+        "id": "p12.4.2",
+        "name": "自信果斷",
+        "level": 2,
+        "score": 3.3
+      },
+      {
+        "id": "p12.4.3",
+        "name": "自主掌控",
+        "level": 2,
+        "score": 5.8
+      },
+      {
+        "id": "p12.5",
+        "name": "成長發展",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.5.1",
+        "name": "適應變化",
+        "level": 2,
+        "score": 5.1
+      },
+      {
+        "id": "p12.5.2",
+        "name": "工作中的好奇心",
+        "level": 2,
+        "score": 4.3
+      },
+      {
+        "id": "p12.5.3",
+        "name": "換位思考",
+        "level": 2,
+        "score": 7.4
+      },
+      {
+        "id": "p12.5.4",
+        "name": "接納回饋",
+        "level": 2,
+        "score": 7.9
+      },
+      {
+        "id": "p12.6",
+        "name": "領導效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.6.1",
+        "name": "培養人才",
+        "level": 2,
+        "score": 6.8
+      },
+      {
+        "id": "p12.6.2",
+        "name": "激勵他人",
+        "level": 2,
+        "score": 8
+      },
+      {
+        "id": "p12.6.3",
+        "name": "推動創新",
+        "level": 2,
+        "score": 5
+      },
+      {
+        "id": "p12.6.4",
+        "name": "促進變革",
+        "level": 2,
+        "score": 5.3
+      },
+      {
+        "id": "p12.7",
+        "name": "人際效能",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.7.1",
+        "name": "管理人際關係",
+        "level": 2,
+        "score": 3.9
+      },
+      {
+        "id": "p12.7.2",
+        "name": "建立共贏關係",
+        "level": 2,
+        "score": 3.8
+      },
+      {
+        "id": "p12.8",
+        "name": "業務管理",
+        "level": 1,
+        "score": null
+      },
+      {
+        "id": "p12.8.1",
+        "name": "制定決策",
+        "level": 2,
+        "score": 4.6
+      },
+      {
+        "id": "p12.8.2",
+        "name": "結果導向",
+        "level": 2,
+        "score": 3.4
+      },
+      {
+        "id": "p12.8.3",
+        "name": "商業敏銳度",
+        "level": 2,
+        "score": 4.9
+      }
+    ],
+    "links": [
+      {
+        "source": "p12",
+        "target": "p12.1"
+      },
+      {
+        "source": "p12.1",
+        "target": "p12.1.1"
+      },
+      {
+        "source": "p12.1",
+        "target": "p12.1.2"
+      },
+      {
+        "source": "p12.1",
+        "target": "p12.1.3"
+      },
+      {
+        "source": "p12.1",
+        "target": "p12.1.4"
+      },
+      {
+        "source": "p12.1",
+        "target": "p12.1.5"
+      },
+      {
+        "source": "p12.1",
+        "target": "p12.1.6"
+      },
+      {
+        "source": "p12",
+        "target": "p12.2"
+      },
+      {
+        "source": "p12.2",
+        "target": "p12.2.1"
+      },
+      {
+        "source": "p12.2",
+        "target": "p12.2.2"
+      },
+      {
+        "source": "p12.2",
+        "target": "p12.2.3"
+      },
+      {
+        "source": "p12.2",
+        "target": "p12.2.4"
+      },
+      {
+        "source": "p12.2",
+        "target": "p12.2.5"
+      },
+      {
+        "source": "p12.2",
+        "target": "p12.2.6"
+      },
+      {
+        "source": "p12",
+        "target": "p12.3"
+      },
+      {
+        "source": "p12.3",
+        "target": "p12.3.1"
+      },
+      {
+        "source": "p12.3",
+        "target": "p12.3.2"
+      },
+      {
+        "source": "p12.3",
+        "target": "p12.3.3"
+      },
+      {
+        "source": "p12",
+        "target": "p12.4"
+      },
+      {
+        "source": "p12.4",
+        "target": "p12.4.1"
+      },
+      {
+        "source": "p12.4",
+        "target": "p12.4.2"
+      },
+      {
+        "source": "p12.4",
+        "target": "p12.4.3"
+      },
+      {
+        "source": "p12",
+        "target": "p12.5"
+      },
+      {
+        "source": "p12.5",
+        "target": "p12.5.1"
+      },
+      {
+        "source": "p12.5",
+        "target": "p12.5.2"
+      },
+      {
+        "source": "p12.5",
+        "target": "p12.5.3"
+      },
+      {
+        "source": "p12.5",
+        "target": "p12.5.4"
+      },
+      {
+        "source": "p12",
+        "target": "p12.6"
+      },
+      {
+        "source": "p12.6",
+        "target": "p12.6.1"
+      },
+      {
+        "source": "p12.6",
+        "target": "p12.6.2"
+      },
+      {
+        "source": "p12.6",
+        "target": "p12.6.3"
+      },
+      {
+        "source": "p12.6",
+        "target": "p12.6.4"
+      },
+      {
+        "source": "p12",
+        "target": "p12.7"
+      },
+      {
+        "source": "p12.7",
+        "target": "p12.7.1"
+      },
+      {
+        "source": "p12.7",
+        "target": "p12.7.2"
+      },
+      {
+        "source": "p12",
+        "target": "p12.8"
+      },
+      {
+        "source": "p12.8",
+        "target": "p12.8.1"
+      },
+      {
+        "source": "p12.8",
+        "target": "p12.8.2"
+      },
+      {
+        "source": "p12.8",
+        "target": "p12.8.3"
+      }
+    ]
+  }
+]

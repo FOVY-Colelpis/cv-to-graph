@@ -8,6 +8,107 @@ const ForceGraph3D = dynamic(() => import("react-force-graph-3d"), {
   ssr: false,
 });
 
+type SkillNode = {
+  id: string;
+  name: string;
+  level?: number;
+  score?: number | null;
+};
+
+type SkillLink = {
+  source: string | SkillNode;
+  target: string | SkillNode;
+};
+
+type SkillGraph = {
+  name: string;
+  nodes: SkillNode[];
+  links: SkillLink[];
+};
+
+const emptyGraph: SkillGraph = {
+  name: "",
+  nodes: [],
+  links: [],
+};
+
+function isGraph(value: any) {
+  return (
+    value &&
+    typeof value === "object" &&
+    Array.isArray(value.nodes) &&
+    Array.isArray(value.links)
+  );
+}
+
+function cloneGraph(graph: SkillGraph): SkillGraph {
+  return {
+    name: graph.name,
+    nodes: graph.nodes.map((node) => ({ ...node })),
+    links: graph.links.map((link) => ({
+      source:
+        typeof link.source === "object" && link.source !== null
+          ? link.source.id
+          : link.source,
+      target:
+        typeof link.target === "object" && link.target !== null
+          ? link.target.id
+          : link.target,
+    })),
+  };
+}
+
+function normalizeGraph(item: any, index: number, fallbackName?: string): SkillGraph | null {
+  const graphSource = isGraph(item) ? item : isGraph(item?.graph) ? item.graph : null;
+
+  if (!graphSource) {
+    return null;
+  }
+
+  return {
+    name:
+      item?.name ||
+      item?.person ||
+      item?.title ||
+      fallbackName ||
+      `第 ${index + 1} 位`,
+    nodes: graphSource.nodes,
+    links: graphSource.links,
+  };
+}
+
+function normalizeGraphs(rawData: any): SkillGraph[] {
+  const listSource = Array.isArray(rawData)
+    ? rawData
+    : Array.isArray(rawData?.people)
+    ? rawData.people
+    : Array.isArray(rawData?.persons)
+    ? rawData.persons
+    : Array.isArray(rawData?.graphs)
+    ? rawData.graphs
+    : Array.isArray(rawData?.data)
+    ? rawData.data
+    : null;
+
+  if (listSource) {
+    return listSource
+      .map((item: any, index: number) => normalizeGraph(item, index))
+      .filter(Boolean) as SkillGraph[];
+  }
+
+  if (isGraph(rawData)) {
+    return [normalizeGraph(rawData, 0, rawData.name || "預設樹")!];
+  }
+
+  if (rawData && typeof rawData === "object") {
+    return Object.entries(rawData)
+      .map(([key, value], index) => normalizeGraph(value, index, key))
+      .filter(Boolean) as SkillGraph[];
+  }
+
+  return [];
+}
+
 function createTextSprite(text: string) {
   const canvas = document.createElement("canvas");
   const ctx = canvas.getContext("2d")!;
@@ -40,33 +141,84 @@ function createTextSprite(text: string) {
   return sprite;
 }
 
-function SkillTree3D({ data }: any) {
+function getNodeColor(level?: number) {
+  if (level === 1) {
+    return "#007BFF";
+  }
+
+  if (level === 2) {
+    return "#28A745";
+  }
+
+  if (level === 3) {
+    return "#FFC107";
+  }
+
+  return "#66ccff";
+}
+
+function getScoreRatio(score?: number | null) {
+  if (typeof score !== "number" || Number.isNaN(score)) {
+    return 0;
+  }
+
+  return Math.min(Math.max(score / 10, 0), 1);
+}
+
+function createFilledSphereTexture(fillRatio: number, fillColor: string) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 256;
+  canvas.height = 256;
+
+  const ctx = canvas.getContext("2d")!;
+  const emptyColor = "#1f2937";
+  const borderColor = "rgba(255,255,255,0.38)";
+  const fillHeight = canvas.height * fillRatio;
+  const fillTop = canvas.height - fillHeight;
+
+  ctx.fillStyle = emptyColor;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.fillStyle = fillColor;
+  ctx.fillRect(0, fillTop, canvas.width, fillHeight);
+
+  ctx.strokeStyle = borderColor;
+  ctx.lineWidth = 10;
+  ctx.strokeRect(5, 5, canvas.width - 10, canvas.height - 10);
+
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.minFilter = THREE.LinearFilter;
+  texture.magFilter = THREE.LinearFilter;
+  texture.needsUpdate = true;
+
+  return texture;
+}
+
+function SkillTree3D({ data }: { data: SkillGraph }) {
   const fgRef = useRef<any>(null);
 
   useEffect(() => {
     if (fgRef.current) {
       fgRef.current.cameraPosition({ z: 200 });
     }
-  }, []);
+  }, [data.name]);
 
   return (
     <ForceGraph3D
+      key={data.name}
       ref={fgRef}
       graphData={data}
       nodeAutoColorBy="level"
       nodeThreeObject={(node: any) => {
-        const geometry = new THREE.SphereGeometry(5 + node.score, 16, 16);
+        const score = typeof node.score === "number" ? node.score : 0;
+        const fillRatio = getScoreRatio(node.score);
+        const nodeColor = getNodeColor(node.level);
+        const geometry = new THREE.SphereGeometry(7 + Math.min(score, 10) * 0.6, 32, 32);
         const material = new THREE.MeshStandardMaterial({
-          color:
-            node.level === 1
-              ? "#007BFF"
-              : node.level === 2
-              ? "#28A745"
-              : node.level === 3 ?
-              "#FFC107"
-              :"#66ccff",
-          opacity: 0.8 - 0.1 * (5 - node.score),
-          transparent: true,
+          map: createFilledSphereTexture(fillRatio, nodeColor),
+          roughness: 0.72,
+          metalness: 0.08,
         });
         const sphere = new THREE.Mesh(geometry, material);
 
@@ -92,50 +244,87 @@ function SkillTree3D({ data }: any) {
 
 export default function App() {
 
-  const [data, setData] = useState(
-//     {
-//   nodes: [
-//     { id: "1", name: "軟體工程基礎", level: 1, score: 5 },
-//     { id: "1.1", name: "程式語言基礎", level: 2, score: 4 },
-//     { id: "1.1.1", name: "Python", level: 3, score: 5 },
-//     { id: "1.1.2", name: "JavaScript", level: 3, score: 5 },
-//     { id: "1.1.3", name: "Tailwind", level: 3, score: 3 },
-//     { id: "2", name: "後端開發", level: 1, score: 4 },
-//     { id: "2.3", name: "網路與通訊", level: 2, score: 4 },
-//     { id: "2.3.1", name: "WebSocket", level: 3, score: 4 },
-//   ],
-//   links: [
-//     { source: "1", target: "1.1" },
-//     { source: "1.1", target: "1.1.1" },
-//     { source: "1.1", target: "1.1.2" },
-//     { source: "1.1", target: "1.1.3" },
-//     { source: "2", target: "2.3" },
-//     { source: "2.3", target: "2.3.1" },
-//   ],
-
-// }
-);
+  const [graphs, setGraphs] = useState<SkillGraph[]>([]);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [errorMessage, setErrorMessage] = useState("");
 
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const response = await fetch('./api/dataFetch'); // 正確的 API 端點
+        const response = await fetch('./api/dataFetch', { cache: "no-store" }); // 正確的 API 端點
         if (!response.ok) {
           throw new Error('Failed to fetch data');
         }
         const result = await response.json();
-        setData(result);
+        const nextGraphs = normalizeGraphs(result);
+        setGraphs(nextGraphs);
+        setActiveIndex(0);
+        setErrorMessage(nextGraphs.length ? "" : "skill_graph.json 沒有可顯示的樹資料");
       } catch (error) {
         console.error('Error fetching data:', error);
+        setErrorMessage("資料讀取失敗，請確認 Data/skill_graph.json 格式正確");
       }
     };
 
     fetchData();
   }, []);
 
+  const activeGraph = graphs[activeIndex] ? cloneGraph(graphs[activeIndex]) : emptyGraph;
+
   return (
-    <div style={{ height: "100vh", background: "#111" }}>
-      <SkillTree3D data={data} />
+    <div style={{ height: "100vh", background: "#111", position: "relative" }}>
+      {graphs.length > 1 && (
+        <div
+          style={{
+            position: "absolute",
+            top: 16,
+            left: 16,
+            zIndex: 10,
+            display: "flex",
+            flexWrap: "wrap",
+            gap: 8,
+            maxWidth: "calc(100vw - 32px)",
+          }}
+        >
+          {graphs.map((graph, index) => (
+            <button
+              key={`${graph.name}-${index}`}
+              type="button"
+              onClick={() => setActiveIndex(index)}
+              style={{
+                border: "1px solid rgba(255,255,255,0.28)",
+                borderRadius: 6,
+                padding: "8px 12px",
+                cursor: "pointer",
+                background: activeIndex === index ? "#f8fafc" : "rgba(17,17,17,0.72)",
+                color: activeIndex === index ? "#111827" : "#f8fafc",
+                fontSize: 14,
+                lineHeight: 1,
+                backdropFilter: "blur(8px)",
+              }}
+            >
+              {graph.name}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {errorMessage ? (
+        <div
+          style={{
+            height: "100%",
+            display: "grid",
+            placeItems: "center",
+            color: "#f8fafc",
+            padding: 24,
+            textAlign: "center",
+          }}
+        >
+          {errorMessage}
+        </div>
+      ) : (
+        <SkillTree3D data={activeGraph} />
+      )}
     </div>
   );
 }
