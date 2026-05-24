@@ -1,0 +1,416 @@
+{
+  "version": "SFIA 9",
+  "mappingScope": "SFIA generic attributes, business skills and behavioural factors for soft-skill expansion",
+  "source": {
+    "name": "SFIA 9 generic attributes directory",
+    "url": "https://sfia-online.org/en/sfia-9/responsibilities/generic-attributes-business-skills-behaviours/generic-attributes-a-z",
+    "accessedDate": "2026-05-24"
+  },
+  "sfiaFactors": {
+    "AUTO": { "name": "Autonomy", "zhName": "自主性" },
+    "INFL": { "name": "Influence", "zhName": "影響力" },
+    "COMP": { "name": "Complexity", "zhName": "複雜度" },
+    "KNGE": { "name": "Knowledge", "zhName": "知識" },
+    "COLL": { "name": "Collaboration", "zhName": "協作" },
+    "COMM": { "name": "Communication", "zhName": "溝通" },
+    "IMPM": { "name": "Improvement mindset", "zhName": "改善思維" },
+    "CRTY": { "name": "Creativity", "zhName": "創造力" },
+    "DECM": { "name": "Decision-making", "zhName": "決策" },
+    "DIGI": { "name": "Digital mindset", "zhName": "數位思維" },
+    "LEAD": { "name": "Leadership", "zhName": "領導力" },
+    "LADV": { "name": "Learning and development", "zhName": "學習與發展" },
+    "PLAN": { "name": "Planning", "zhName": "規劃" },
+    "PROB": { "name": "Problem-solving", "zhName": "問題解決" },
+    "ADAP": { "name": "Adaptability", "zhName": "適應力" },
+    "SCPE": { "name": "Security, privacy and ethics", "zhName": "安全、隱私與倫理" }
+  },
+  "trees": [
+    {
+      "id": "p1.1",
+      "name": "目標驅動職能",
+      "children": [
+        {
+          "id": "p1.1.1",
+          "name": "建立方向",
+          "definitionBasis": "說明團隊存在的重要性，與成員共同設定具體、可衡量的團隊目標，確保大家朝同一方向前進。",
+          "sfia": [
+            { "code": "LEAD", "fit": "high", "reason": "核心行為是說明目的、設定共同方向，符合引導團隊對齊目標的領導行為。" },
+            { "code": "PLAN", "fit": "high", "reason": "定義中明確要求設定具體可衡量目標，符合有系統地組織目標與任務。" },
+            { "code": "COMM", "fit": "medium", "reason": "需要向團隊成員清楚說明團隊目的與目標。" }
+          ],
+          "notSfia": [
+            { "code": "DECM", "reason": "此項重點不是在多方案中作決策，而是建立方向與目標一致性。" },
+            { "code": "CRTY", "reason": "定義未強調創造新想法或創新方案。" }
+          ]
+        },
+        {
+          "id": "p1.1.2",
+          "name": "發展架構",
+          "definitionBasis": "及時調整並明確團隊成員職責，善用成員優勢，建立團隊發展架構以實現團隊功能與目標。",
+          "sfia": [
+            { "code": "PLAN", "fit": "high", "reason": "明確職責、建立架構與任務分工，是規劃與組織工作的直接對應。" },
+            { "code": "LEAD", "fit": "medium", "reason": "善用成員優勢並建立團隊功能，帶有團隊引導與配置責任。" },
+            { "code": "COMP", "fit": "medium", "reason": "需要處理角色、職責、資源與目標之間的相互依賴。" }
+          ],
+          "notSfia": [
+            { "code": "COMM", "reason": "溝通是執行手段，但定義核心是角色架構與責任設計。" },
+            { "code": "DIGI", "reason": "未涉及數位工具或數位工作方式。" }
+          ]
+        },
+        {
+          "id": "p1.1.3",
+          "name": "給予支持協助",
+          "definitionBasis": "主動協助團隊成員說服管理層、取得資源與培訓機會，建立主人翁意識與自信心，幫助團隊成功。",
+          "sfia": [
+            { "code": "COLL", "fit": "high", "reason": "主動協助他人取得資源、排除阻礙，符合協作與資源協調。" },
+            { "code": "LADV", "fit": "high", "reason": "定義明確提到培訓機會與成員能力/信心建立。" },
+            { "code": "INFL", "fit": "medium", "reason": "協助說服管理層取得資源，包含向上影響。" }
+          ],
+          "notSfia": [
+            { "code": "AUTO", "reason": "此項不是個人自主交付，而是支援他人與團隊。" },
+            { "code": "DECM", "reason": "未強調評估選項或承擔決策取捨。" }
+          ]
+        },
+        {
+          "id": "p1.1.4",
+          "name": "促成共識",
+          "definitionBasis": "與團隊成員明確後續具體行動步驟，定期討論進度，確保有效執行並及時消除障礙。",
+          "sfia": [
+            { "code": "PLAN", "fit": "high", "reason": "定義重點是行動步驟、進度討論與障礙消除，比單純共識更偏執行規劃。" },
+            { "code": "COLL", "fit": "high", "reason": "需要與團隊成員一起確認行動與追蹤進度。" },
+            { "code": "COMM", "fit": "medium", "reason": "定期討論進度、同步障礙需要清楚溝通。" }
+          ],
+          "notSfia": [
+            { "code": "INFL", "reason": "名稱像影響共識，但定義更偏行動落實與追蹤，不是說服他人改變立場。" },
+            { "code": "CRTY", "reason": "未涉及創意生成或創新解法。" }
+          ]
+        },
+        {
+          "id": "p1.1.5",
+          "name": "共同參與",
+          "definitionBasis": "廣泛徵求意見，邀請團隊成員參與決策，以取得認同與承諾，促進團隊目標達成。",
+          "sfia": [
+            { "code": "COLL", "fit": "high", "reason": "廣泛徵求意見並邀請參與決策，是協作的核心行為。" },
+            { "code": "DECM", "fit": "medium", "reason": "定義明確包含參與決策過程，但不是個人決策能力本身。" },
+            { "code": "INFL", "fit": "medium", "reason": "透過參與感取得認同與承諾，具有影響力效果。" }
+          ],
+          "notSfia": [
+            { "code": "AUTO", "reason": "重點是共同參與，而非個人獨立自主。" },
+            { "code": "KNGE", "reason": "未強調知識深度或專業知識應用。" }
+          ]
+        },
+        {
+          "id": "p1.1.6",
+          "name": "分享重要資訊",
+          "definitionBasis": "及時分享有助團隊目標的重要資訊，如決策、產業趨勢、問題與改進建議，讓團隊專注正確任務。",
+          "sfia": [
+            { "code": "COMM", "fit": "high", "reason": "核心就是及時、清楚分享決策、趨勢、問題與建議。" },
+            { "code": "KNGE", "fit": "high", "reason": "產業趨勢與改進建議需要把知識轉換為團隊可用資訊。" },
+            { "code": "IMPM", "fit": "medium", "reason": "定義明確包含指出問題與改進建議。" }
+          ],
+          "notSfia": [
+            { "code": "COLL", "reason": "資訊分享可支援協作，但此項本身不要求共同完成任務或協調資源。" },
+            { "code": "DECM", "reason": "雖會分享決策資訊，但不是評估並制定決策。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.2",
+      "name": "價值觀影響職能",
+      "children": [
+        {
+          "id": "p1.2.1",
+          "name": "選擇有效的影響力方法",
+          "definitionBasis": "根據場景與對象採用有效說服技巧，觀察對方反應並調整策略，消除顧慮、贏得承諾、促成共識。",
+          "sfia": [
+            { "code": "INFL", "fit": "high", "reason": "定義直接指向說服、贏得承諾與促成共識，是影響力的強對應。" },
+            { "code": "ADAP", "fit": "high", "reason": "需要根據對方反應調整策略，符合情境調適。" },
+            { "code": "COMM", "fit": "medium", "reason": "說服技巧與消除顧慮需要有效訊息交換。" }
+          ],
+          "notSfia": [
+            { "code": "PLAN", "reason": "雖有策略選擇，但不是任務、資源或時程規劃。" },
+            { "code": "DECM", "reason": "不是評估方案後做決策，而是選擇影響方法。" }
+          ]
+        },
+        {
+          "id": "p1.2.2",
+          "name": "提供有信服力的論點",
+          "definitionBasis": "技巧性包裝觀點，例如展示資料、用新角度引導思考、以圖像化資訊調動情緒，或用提問打動對方。",
+          "sfia": [
+            { "code": "COMM", "fit": "high", "reason": "核心是包裝與表達觀點，讓對方理解並被說服。" },
+            { "code": "INFL", "fit": "high", "reason": "目的在於打動對方加入行動，屬於影響承諾的行為。" },
+            { "code": "CRTY", "fit": "medium", "reason": "使用圖像化、重新框架與巧妙提問，帶有創意表達。" }
+          ],
+          "notSfia": [
+            { "code": "DECM", "reason": "此項使用資料支持論點，但目的不是做決策或選擇方案。" },
+            { "code": "PROB", "reason": "可能涉及問題理解，但定義核心是說服性呈現，不是解題流程。" }
+          ]
+        },
+        {
+          "id": "p1.2.3",
+          "name": "澄清現況",
+          "definitionBasis": "找到關鍵決策人，透過提問了解對方立場，同時表明期待與需要配合之處，深入探討矛盾與看法以收集資訊。",
+          "sfia": [
+            { "code": "COMM", "fit": "high", "reason": "透過提問、表明期待與探討看法來建立共同理解。" },
+            { "code": "PROB", "fit": "high", "reason": "釐清矛盾、背景、立場與資訊，是解決問題前的分析階段。" },
+            { "code": "INFL", "fit": "medium", "reason": "鎖定關鍵決策人並為影響目標蒐集資訊。" }
+          ],
+          "notSfia": [
+            { "code": "KNGE", "reason": "此項重點是現況澄清與利害關係人立場，不是知識深度本身。" },
+            { "code": "LEAD", "reason": "沒有引導團隊或設定方向的領導責任。" }
+          ]
+        },
+        {
+          "id": "p1.2.4",
+          "name": "展現人際技巧",
+          "definitionBasis": "真誠聆聽對方觀點、適時分享見解，並在對方有情緒時合宜展現同理心，降低抗拒並建立良好互動關係。",
+          "sfia": [
+            { "code": "COMM", "fit": "high", "reason": "聆聽、分享、理解情緒都是溝通行為的強對應。" },
+            { "code": "COLL", "fit": "high", "reason": "建立互信互動關係，是後續合作與影響的基礎。" },
+            { "code": "INFL", "fit": "medium", "reason": "人際技巧用來降低抗拒並支撐影響力，但不是直接說服策略。" }
+          ],
+          "notSfia": [
+            { "code": "DECM", "reason": "未涉及評估選項或選擇行動方案。" },
+            { "code": "PLAN", "reason": "未涉及工作、資源或時程安排。" }
+          ]
+        },
+        {
+          "id": "p1.2.5",
+          "name": "共商解決方案",
+          "definitionBasis": "以達成共識為目標，尊重不同意見，求同存異，找出分歧關鍵，形成雙方有利且可落地實施的解決方案。",
+          "sfia": [
+            { "code": "COLL", "fit": "high", "reason": "共同討論、尊重意見並形成雙方接受方案，是協作的強對應。" },
+            { "code": "PROB", "fit": "high", "reason": "找出分歧關鍵並形成可落地方案，符合問題解決。" },
+            { "code": "INFL", "fit": "medium", "reason": "透過共識形成讓雙方承諾方案，具有影響效果。" }
+          ],
+          "notSfia": [
+            { "code": "DECM", "reason": "會涉及方案選擇，但此項核心是共商與共識，不是單方決策。" },
+            { "code": "CRTY", "reason": "可有創意方案，但定義沒有把創新或新想法作為主要要求。" }
+          ]
+        },
+        {
+          "id": "p1.2.6",
+          "name": "將承諾付諸行動",
+          "definitionBasis": "確定解決方案後，依對方立場討論下一步行動，對雙方職責、時間節點、進度監督達成共識，並主動提供支援或資源。",
+          "sfia": [
+            { "code": "PLAN", "fit": "high", "reason": "明確下一步、職責、時間節點與監督安排，是規劃的強對應。" },
+            { "code": "COLL", "fit": "high", "reason": "需要與對方共同確認責任與支援資源。" },
+            { "code": "AUTO", "fit": "medium", "reason": "在自己的責任範圍內主動支援，對承諾有自主承擔。" }
+          ],
+          "notSfia": [
+            { "code": "IMPM", "reason": "此項重點是承諾落地與追蹤安排，不是持續改善流程。" },
+            { "code": "CRTY", "reason": "未要求產生創新方法。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.3",
+      "name": "實現目標",
+      "children": [
+        {
+          "id": "p1.3.1",
+          "name": "自我驅動力",
+          "sfia": [
+            { "code": "AUTO", "fit": "high", "reason": "主動推進工作並對成果負責。" },
+            { "code": "IMPM", "fit": "medium", "reason": "持續尋找讓表現更好的方式。" },
+            { "code": "ADAP", "fit": "medium", "reason": "面對阻礙時維持行動並調整路徑。" }
+          ]
+        },
+        {
+          "id": "p1.3.2",
+          "name": "可靠性",
+          "sfia": [
+            { "code": "AUTO", "fit": "high", "reason": "穩定交付並承擔結果責任。" },
+            { "code": "PLAN", "fit": "medium", "reason": "透過規劃與追蹤維持交付品質。" },
+            { "code": "SCPE", "fit": "medium", "reason": "以符合倫理與責任的方式執行承諾。" }
+          ]
+        },
+        {
+          "id": "p1.3.3",
+          "name": "合作導向",
+          "sfia": [
+            { "code": "COLL", "fit": "high", "reason": "以共同成果為中心協調行動。" },
+            { "code": "COMM", "fit": "medium", "reason": "維持合作所需的溝通與透明度。" },
+            { "code": "INFL", "fit": "low", "reason": "透過合作行為影響團隊互動品質。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.4",
+      "name": "領導風格",
+      "children": [
+        {
+          "id": "p1.4.1",
+          "name": "輔導意願",
+          "sfia": [
+            { "code": "LADV", "fit": "high", "reason": "投入他人的學習、成長與能力發展。" },
+            { "code": "LEAD", "fit": "medium", "reason": "引導個人或團隊提升表現。" },
+            { "code": "COMM", "fit": "medium", "reason": "用回饋與對話支持成長。" }
+          ]
+        },
+        {
+          "id": "p1.4.2",
+          "name": "自信果斷",
+          "sfia": [
+            { "code": "DECM", "fit": "high", "reason": "在資訊與風險下做出明確選擇。" },
+            { "code": "INFL", "fit": "medium", "reason": "用清楚立場帶動他人行動。" },
+            { "code": "AUTO", "fit": "medium", "reason": "願意承擔決策責任。" }
+          ]
+        },
+        {
+          "id": "p1.4.3",
+          "name": "自主掌控",
+          "sfia": [
+            { "code": "AUTO", "fit": "high", "reason": "管理自身工作方式、責任與結果。" },
+            { "code": "PLAN", "fit": "medium", "reason": "安排優先順序並掌控進度。" },
+            { "code": "COMP", "fit": "low", "reason": "在多重限制下調整工作處理方式。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.5",
+      "name": "成長發展",
+      "children": [
+        {
+          "id": "p1.5.1",
+          "name": "適應變化",
+          "sfia": [
+            { "code": "ADAP", "fit": "high", "reason": "因應變化並在挑戰中維持有效行動。" },
+            { "code": "IMPM", "fit": "medium", "reason": "從變化中找出改善工作方式的機會。" },
+            { "code": "COMP", "fit": "medium", "reason": "處理變動帶來的任務複雜度。" }
+          ]
+        },
+        {
+          "id": "p1.5.2",
+          "name": "工作中的好奇心",
+          "sfia": [
+            { "code": "LADV", "fit": "high", "reason": "主動學習新知並擴展能力。" },
+            { "code": "KNGE", "fit": "medium", "reason": "持續累積與應用工作所需知識。" },
+            { "code": "CRTY", "fit": "medium", "reason": "透過探索產生新的想法與做法。" }
+          ]
+        },
+        {
+          "id": "p1.5.3",
+          "name": "換位思考",
+          "sfia": [
+            { "code": "COMM", "fit": "high", "reason": "理解他人觀點並調整互動方式。" },
+            { "code": "COLL", "fit": "medium", "reason": "以他人需求促進合作品質。" },
+            { "code": "INFL", "fit": "low", "reason": "理解利害關係人後提升影響效果。" }
+          ]
+        },
+        {
+          "id": "p1.5.4",
+          "name": "接納回饋",
+          "sfia": [
+            { "code": "LADV", "fit": "high", "reason": "把回饋轉化為學習與能力提升。" },
+            { "code": "IMPM", "fit": "high", "reason": "用回饋修正工作實務並改善成果。" },
+            { "code": "ADAP", "fit": "medium", "reason": "依回饋調整行為與工作方式。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.6",
+      "name": "領導效能",
+      "children": [
+        {
+          "id": "p1.6.1",
+          "name": "培養人才",
+          "sfia": [
+            { "code": "LADV", "fit": "high", "reason": "建立他人能力並支持職涯成長。" },
+            { "code": "LEAD", "fit": "high", "reason": "引導團隊成員朝目標發展。" },
+            { "code": "COLL", "fit": "medium", "reason": "創造支持學習與合作的環境。" }
+          ]
+        },
+        {
+          "id": "p1.6.2",
+          "name": "激勵他人",
+          "sfia": [
+            { "code": "LEAD", "fit": "high", "reason": "帶動他人投入並推進正向成果。" },
+            { "code": "INFL", "fit": "high", "reason": "透過影響力提升行動意願。" },
+            { "code": "COMM", "fit": "medium", "reason": "用清楚訊息傳達目標與期待。" }
+          ]
+        },
+        {
+          "id": "p1.6.3",
+          "name": "推動創新",
+          "sfia": [
+            { "code": "CRTY", "fit": "high", "reason": "產生並應用新想法以改善成果。" },
+            { "code": "IMPM", "fit": "high", "reason": "持續尋找流程、產品或服務的改善機會。" },
+            { "code": "DIGI", "fit": "medium", "reason": "善用數位工具與思維推進創新。" }
+          ]
+        },
+        {
+          "id": "p1.6.4",
+          "name": "促進變革",
+          "sfia": [
+            { "code": "ADAP", "fit": "high", "reason": "帶領個人或團隊調整以回應變化。" },
+            { "code": "LEAD", "fit": "medium", "reason": "引導變革方向並維持動能。" },
+            { "code": "INFL", "fit": "medium", "reason": "取得認同並降低推動阻力。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.7",
+      "name": "人際效能",
+      "children": [
+        {
+          "id": "p1.7.1",
+          "name": "管理人際關係",
+          "sfia": [
+            { "code": "COLL", "fit": "high", "reason": "建立並維持有效合作關係。" },
+            { "code": "COMM", "fit": "high", "reason": "透過溝通降低誤解並促進互信。" },
+            { "code": "INFL", "fit": "medium", "reason": "以關係品質支撐影響力。" }
+          ]
+        },
+        {
+          "id": "p1.7.2",
+          "name": "建立共贏關係",
+          "sfia": [
+            { "code": "COLL", "fit": "high", "reason": "協調資源與利益以形成共同成果。" },
+            { "code": "INFL", "fit": "medium", "reason": "影響利害關係人接受互利方案。" },
+            { "code": "COMM", "fit": "medium", "reason": "清楚表達需求、限制與交換條件。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1.8",
+      "name": "業務管理",
+      "children": [
+        {
+          "id": "p1.8.1",
+          "name": "制定決策",
+          "sfia": [
+            { "code": "DECM", "fit": "high", "reason": "評估選項、風險與影響後選擇行動。" },
+            { "code": "PROB", "fit": "medium", "reason": "用分析方法支撐決策品質。" },
+            { "code": "COMP", "fit": "medium", "reason": "在複雜情境中處理取捨。" }
+          ]
+        },
+        {
+          "id": "p1.8.2",
+          "name": "結果導向",
+          "sfia": [
+            { "code": "PLAN", "fit": "high", "reason": "聚焦目標並安排可追蹤的行動。" },
+            { "code": "AUTO", "fit": "medium", "reason": "對交付成果與責任展現主動性。" },
+            { "code": "IMPM", "fit": "medium", "reason": "持續調整做法以提升結果。" }
+          ]
+        },
+        {
+          "id": "p1.8.3",
+          "name": "商業敏銳度",
+          "sfia": [
+            { "code": "KNGE", "fit": "high", "reason": "理解業務、組織與情境知識以支撐判斷。" },
+            { "code": "DECM", "fit": "medium", "reason": "用商業影響與風險取捨制定選擇。" },
+            { "code": "INFL", "fit": "medium", "reason": "以業務洞察影響優先順序與行動。" }
+          ]
+        }
+      ]
+    }
+  ]
+}
